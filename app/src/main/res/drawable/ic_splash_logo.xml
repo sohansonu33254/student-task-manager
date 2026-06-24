@@ -1,0 +1,72 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Glowing Background Effect -->
+    <path
+        android:pathData="M20,20h60v60h-60z"
+        android:fillAlpha="0.1">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:centerX="50"
+                android:centerY="50"
+                android:gradientRadius="40"
+                android:type="radial">
+                <item android:color="#BB86FC" android:offset="0" />
+                <item android:color="#00000000" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Main Clipboard Body -->
+    <path
+        android:pathData="M35,25h35c2.2,0 4,1.8 4,4v50c0,2.2 -1.8,4 -4,4h-35c-2.2,0 -4,-1.8 -4,-4v-50C31,26.8 32.8,25 35,25z"
+        android:fillColor="#9575CD" />
+
+    <!-- Clipboard Top Clip -->
+    <path
+        android:pathData="M42,22h16c1.1,0 2,0.9 2,2v4c0,1.1 -0.9,2 -2,2h-16c-1.1,0 -2,-0.9 -2,-2v-4C40,22.9 40.9,22 42,22z"
+        android:fillColor="#7E57C2" />
+
+    <!-- Paper -->
+    <path
+        android:pathData="M37,32h31v42h-31z"
+        android:fillColor="#EDE7F6" />
+
+    <!-- Lines on Paper -->
+    <path
+        android:pathData="M42,40h20M42,48h20M42,56h10"
+        android:strokeColor="#BDBDBD"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round" />
+
+    <!-- Blue Checkbox Square -->
+    <path
+        android:pathData="M28,52h20c1.1,0 2,0.9 2,2v20c0,1.1 -0.9,2 -2,2h-20c-1.1,0 -2,-0.9 -2,-2v-20C26,52.9 26.9,52 28,52z"
+        android:fillColor="#B39DDB" />
+
+    <!-- Checkmark inside square -->
+    <path
+        android:pathData="M31,65l4,4l10,-10"
+        android:strokeColor="#1A237E"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Pencil -->
+    <path
+        android:pathData="M78,42l-22,22l-4,0l0,-4l22,-22z"
+        android:fillColor="#CE93D8" />
+    <path
+        android:pathData="M78,42l2,2l-22,22l-2,-2z"
+        android:fillColor="#F06292" />
+
+    <!-- Decorative Stars -->
+    <path android:pathData="M80,30l1.5,1.5l1.5,-1.5l-1.5,-1.5z" android:fillColor="#E1BEE7" />
+    <path android:pathData="M25,40l1.5,1.5l1.5,-1.5l-1.5,-1.5z" android:fillColor="#E1BEE7" />
+    <path android:pathData="M85,65l1,1l1,-1l-1,-1z" android:fillColor="#E1BEE7" />
+
+</vector>
